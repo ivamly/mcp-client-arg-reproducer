@@ -1,0 +1,14 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      client:
+        stdio:
+          connections:
+            codebase:
+              command: /path/to/mcp/server
+#              Comment next two lines to get java.lang.IllegalArgumentException: The args can not be null
+              args:
+                -
